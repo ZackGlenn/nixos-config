@@ -62,6 +62,18 @@
           "-c"
           "yazi --chooser-file {}"
         ];
+        multiple_files.command = [
+          "kitty"
+          "sh"
+          "-c"
+          "yazi --chooser-file {}"
+        ];
+        folder.command = [
+          "kitty"
+          "sh"
+          "-c"
+          "yazi --chooser-file {}"
+        ];
       };
       colors.webpage.preferred_color_scheme = "dark";
       content = {
